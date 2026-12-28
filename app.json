@@ -1,0 +1,123 @@
+{
+  "id": "farmacia",
+  "name": "FARMACIA",
+  "tagline": "farmacii deschise lângă tine",
+  "singular": "Farmacie",
+  "icon": "💊",
+  "color": "#2e7d32",
+  "data": "https://chiuta.ro/vatra-date/farmacia/",
+  "tag": "vatra-farmacia",
+  "version": "0.2.1",
+  "fields": {
+    "operator": "Operator",
+    "opening_hours": "Program",
+    "phone": "Telefon",
+    "wheelchair": "Acces cu scaun rulant",
+    "dispensing": "Eliberează rețete"
+  },
+  "reports": {
+    "ok": "✅ Deschisă",
+    "closed": "🔒 Închisă",
+    "gone": "👻 Nu mai există"
+  },
+  "bad": [
+    "closed",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "h24",
+      "tag": "opening_hours",
+      "value": "24/7",
+      "label": "Non-stop"
+    },
+    {
+      "id": "wc",
+      "tag": "wheelchair",
+      "value": "yes",
+      "label": "♿ Accesibilă"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "open pharmacies near you",
+      "singular": "Pharmacy",
+      "fields": {
+        "operator": "Operator",
+        "opening_hours": "Hours",
+        "phone": "Phone",
+        "wheelchair": "Wheelchair access",
+        "dispensing": "Dispenses prescriptions"
+      },
+      "reports": {
+        "ok": "✅ Open",
+        "closed": "🔒 Closed",
+        "gone": "👻 Gone"
+      },
+      "filters": {
+        "h24": "24/7",
+        "wc": "♿ Accessible"
+      }
+    },
+    "hu": {
+      "tagline": "nyitva tartó patikák a közelben",
+      "singular": "Gyógyszertár",
+      "fields": {
+        "operator": "Üzemeltető",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon",
+        "wheelchair": "Kerekesszékkel",
+        "dispensing": "Receptet kivált"
+      },
+      "reports": {
+        "ok": "✅ Nyitva",
+        "closed": "🔒 Zárva",
+        "gone": "👻 Megszűnt"
+      },
+      "filters": {
+        "h24": "Éjjel-nappal",
+        "wc": "♿ Akadálymentes"
+      }
+    },
+    "de": {
+      "tagline": "offene Apotheken in deiner Nähe",
+      "singular": "Apotheke",
+      "fields": {
+        "operator": "Betreiber",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon",
+        "wheelchair": "Rollstuhlzugang",
+        "dispensing": "Rezeptabgabe"
+      },
+      "reports": {
+        "ok": "✅ Geöffnet",
+        "closed": "🔒 Geschlossen",
+        "gone": "👻 Gibt es nicht mehr"
+      },
+      "filters": {
+        "h24": "Rund um die Uhr",
+        "wc": "♿ Barrierefrei"
+      }
+    },
+    "fr": {
+      "tagline": "pharmacies ouvertes près de vous",
+      "singular": "Pharmacie",
+      "fields": {
+        "operator": "Exploitant",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone",
+        "wheelchair": "Accès fauteuil",
+        "dispensing": "Délivre sur ordonnance"
+      },
+      "reports": {
+        "ok": "✅ Ouverte",
+        "closed": "🔒 Fermée",
+        "gone": "👻 N’existe plus"
+      },
+      "filters": {
+        "h24": "24 h/24",
+        "wc": "♿ Accessible"
+      }
+    }
+  }
+}
