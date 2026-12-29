@@ -1,0 +1,42 @@
+{
+ "tagline": "medicamentariae apertae prope te",
+ "singular": "Medicamentaria",
+ "fields": {
+  "operator": "Curator",
+  "opening_hours": "Horae",
+  "phone": "Telephonum",
+  "wheelchair": "Aditus sellae rotatili",
+  "dispensing": "Praescripta praebet"
+ },
+ "reports": {
+  "ok": "✅ Aperta",
+  "closed": "🔒 Clausa",
+  "gone": "👻 Non iam exstat"
+ },
+ "landing": {
+  "headline": "Quae medicamentaria nunc patet?",
+  "lead": "Medicamentariae Romaniae in tabula, cum horis ubi notae sunt et nuntiis hominum.",
+  "cards": [
+   [
+    "🕒",
+    "Nunc aperta",
+    "Cribrum medicamentarias celat quas clausas esse constat. Quarum horae ignotae sunt, visibiles manent."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Cribrum proprium medicamentariis die noctuque apertis."
+   ]
+  ],
+  "faq": [
+   [
+    "Suntne horae certae?",
+    "Ex OpenStreetMap veniunt et obsoletae esse aut deesse possunt. Si res urget, prius telephona. In periculo medico: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Pervium"
+ }
+}

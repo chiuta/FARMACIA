@@ -1,0 +1,42 @@
+{
+ "tagline": "yanıñda açıq eczahaneler",
+ "singular": "Eczahane",
+ "fields": {
+  "operator": "İşletici",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "wheelchair": "Tegerekli kürsünen irişim",
+  "dispensing": "Reçete boyunca ilâc bere"
+ },
+ "reports": {
+  "ok": "✅ Açıq",
+  "closed": "🔒 Qapalı",
+  "gone": "👻 Artıq yoq"
+ },
+ "landing": {
+  "headline": "Şimdi angi eczahane açıq?",
+  "lead": "Romaniyadaki eczahaneler haritada, belli olsa iş saatları ve insanlarnıñ haberlerinen.",
+  "cards": [
+   [
+    "🕒",
+    "Şimdi açıq",
+    "Süzgüç qapalı olğanı belli eczahanelerni gizley. Saatları belli olmağanlar körünip qala."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Gece-kündüz çalışqan eczahaneler içün ayrı süzgüç."
+   ]
+  ],
+  "faq": [
+   [
+    "Saatlarğa inanmaq mümkünmi?",
+    "Olar OpenStreetMap'ten kele, eski olmaq yaki olmamaq mümkün. Aşığıç olsa, evelâ telefon et. Tibbiy aşığıç hal: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ İrişimli"
+ }
+}

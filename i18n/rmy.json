@@ -1,0 +1,42 @@
+{
+ "tagline": "phuterde farmàcie paśal tute",
+ "singular": "Farmàcia",
+ "fields": {
+  "operator": "Operatori",
+  "opening_hours": "Programo",
+  "phone": "Telefono",
+  "wheelchair": "Aresipen rotenqe skaminesa",
+  "dispensing": "Del drab recetaça"
+ },
+ "reports": {
+  "ok": "✅ Phuterdi",
+  "closed": "🔒 Phandli",
+  "gone": "👻 Maj naj"
+ },
+ "landing": {
+  "headline": "Savi farmàcia si phuterdi akana?",
+  "lead": "Farmàcie ande Rumùnia pe harta, programoça kaj si prinʒardo thaj raporturença katar e manuśa.",
+  "cards": [
+   [
+    "🕒",
+    "Phuterdo akana",
+    "O filtro garavel e farmàcie pal save ʒanel pes kaj si phandle. Kodola bi prinʒarde programosqo aćhen dićhimale."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Aver filtro vaś e farmàcie phuterde sasti rat thaj dives."
+   ]
+  ],
+  "faq": [
+   [
+    "Śaj te paćas e programoste?",
+    "Avel andar OpenStreetMap thaj śaj te avel purano vaj te falil. Te si sigo, akhar anglal. Medikalno urʒènca: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Aresimasqi"
+ }
+}

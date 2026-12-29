@@ -1,0 +1,42 @@
+{
+ "tagline": "otvorene ljekarne blizu tebe",
+ "singular": "Ljekarna",
+ "fields": {
+  "operator": "Upravitelj",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "wheelchair": "Pristup kolicima",
+  "dispensing": "Izdaje lijekove na recept"
+ },
+ "reports": {
+  "ok": "✅ Otvorena",
+  "closed": "🔒 Zatvorena",
+  "gone": "👻 Više ne postoji"
+ },
+ "landing": {
+  "headline": "Koja je ljekarna sada otvorena?",
+  "lead": "Ljekarne u Rumunjskoj na karti, s radnim vremenom gdje je poznato i prijavama ljudi.",
+  "cards": [
+   [
+    "🕒",
+    "Sada otvoreno",
+    "Filtar skriva ljekarne za koje se zna da su zatvorene. One s nepoznatim radnim vremenom ostaju vidljive."
+   ],
+   [
+    "🌙",
+    "0–24",
+    "Zaseban filtar za ljekarne otvorene danonoćno."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li radno vrijeme pouzdano?",
+    "Dolazi iz OpenStreetMap i može biti zastarjelo ili nedostajati. Ako je hitno, prvo nazovi. Hitna medicinska pomoć: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "0–24",
+  "wc": "♿ Pristupačno"
+ }
+}

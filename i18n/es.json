@@ -1,0 +1,42 @@
+{
+ "tagline": "farmacias abiertas cerca de ti",
+ "singular": "Farmacia",
+ "fields": {
+  "operator": "Gestor",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "wheelchair": "Acceso en silla de ruedas",
+  "dispensing": "Dispensa recetas"
+ },
+ "reports": {
+  "ok": "✅ Abierta",
+  "closed": "🔒 Cerrada",
+  "gone": "👻 Ya no existe"
+ },
+ "landing": {
+  "headline": "¿Qué farmacia está abierta ahora?",
+  "lead": "Farmacias de Rumanía en un mapa, con horarios cuando se conocen y avisos de la gente.",
+  "cards": [
+   [
+    "🕒",
+    "Abierto ahora",
+    "El filtro oculta las farmacias que se sabe que están cerradas. Las de horario desconocido siguen visibles."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Un filtro aparte para las farmacias abiertas las 24 horas."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Son fiables los horarios?",
+    "Vienen de OpenStreetMap y pueden estar desfasados o faltar. Si es urgente, llama antes. Emergencia médica: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Accesible"
+ }
+}

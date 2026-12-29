@@ -1,0 +1,42 @@
+{
+ "tagline": "yakınındaki açık eczaneler",
+ "singular": "Eczane",
+ "fields": {
+  "operator": "İşletmeci",
+  "opening_hours": "Saatler",
+  "phone": "Telefon",
+  "wheelchair": "Tekerlekli sandalye erişimi",
+  "dispensing": "Reçeteli ilaç verir"
+ },
+ "reports": {
+  "ok": "✅ Açık",
+  "closed": "🔒 Kapalı",
+  "gone": "👻 Artık yok"
+ },
+ "landing": {
+  "headline": "Şu an hangi eczane açık?",
+  "lead": "Romanya'daki eczaneler haritada; bilindiği yerlerde çalışma saatleri ve insanların bildirimleriyle.",
+  "cards": [
+   [
+    "🕒",
+    "Şu an açık",
+    "Filtre, kapalı olduğu bilinen eczaneleri gizler. Saati bilinmeyenler görünmeye devam eder."
+   ],
+   [
+    "🌙",
+    "7/24",
+    "Gece gündüz açık eczaneler için ayrı bir filtre."
+   ]
+  ],
+  "faq": [
+   [
+    "Saatler güvenilir mi?",
+    "OpenStreetMap'ten gelir; eski ya da eksik olabilir. Acilse önce ara. Tıbbi acil durum: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "7/24",
+  "wc": "♿ Erişilebilir"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "otwarte apteki blisko ciebie",
+ "singular": "Apteka",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Godziny",
+  "phone": "Telefon",
+  "wheelchair": "Dostęp dla wózków",
+  "dispensing": "Realizuje recepty"
+ },
+ "reports": {
+  "ok": "✅ Otwarta",
+  "closed": "🔒 Zamknięta",
+  "gone": "👻 Już nie istnieje"
+ },
+ "landing": {
+  "headline": "Która apteka jest teraz otwarta?",
+  "lead": "Apteki w Rumunii na mapie, z godzinami otwarcia (jeśli są znane) i zgłoszeniami ludzi.",
+  "cards": [
+   [
+    "🕒",
+    "Otwarte teraz",
+    "Filtr ukrywa apteki, o których wiadomo, że są zamknięte. Te bez znanych godzin pozostają widoczne."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Osobny filtr dla aptek całodobowych."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy godziny są wiarygodne?",
+    "Pochodzą z OpenStreetMap i mogą być nieaktualne lub ich brakować. Jeśli to pilne, najpierw zadzwoń. Nagły przypadek medyczny: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Dostępna"
+ }
+}

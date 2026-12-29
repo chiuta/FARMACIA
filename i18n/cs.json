@@ -1,0 +1,42 @@
+{
+ "tagline": "otevřené lékárny ve vašem okolí",
+ "singular": "Lékárna",
+ "fields": {
+  "operator": "Provozovatel",
+  "opening_hours": "Otevírací doba",
+  "phone": "Telefon",
+  "wheelchair": "Přístup na vozíku",
+  "dispensing": "Vydává léky na předpis"
+ },
+ "reports": {
+  "ok": "✅ Otevřeno",
+  "closed": "🔒 Zavřeno",
+  "gone": "👻 Zrušeno"
+ },
+ "landing": {
+  "headline": "Která lékárna má teď otevřeno?",
+  "lead": "Lékárny v Rumunsku na mapě, s otevírací dobou, pokud je známá, a hlášeními lidí.",
+  "cards": [
+   [
+    "🕒",
+    "Teď otevřeno",
+    "Filtr skryje lékárny, o nichž víme, že jsou zavřené. Ty s neznámou dobou zůstávají vidět."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Samostatný filtr pro nonstop lékárny."
+   ]
+  ],
+  "faq": [
+   [
+    "Dá se otevírací době věřit?",
+    "Pochází z OpenStreetMap a může být zastaralá nebo chybět. Pokud spěcháte, nejdřív zavolejte. Zdravotní tíseň: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Bezbariérové"
+ }
+}

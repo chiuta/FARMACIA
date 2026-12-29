@@ -1,0 +1,42 @@
+{
+ "tagline": "farmacie aperte vicino a te",
+ "singular": "Farmacia",
+ "fields": {
+  "operator": "Gestore",
+  "opening_hours": "Orari",
+  "phone": "Telefono",
+  "wheelchair": "Accesso in carrozzina",
+  "dispensing": "Dispensa farmaci con ricetta"
+ },
+ "reports": {
+  "ok": "✅ Aperta",
+  "closed": "🔒 Chiusa",
+  "gone": "👻 Non c’è più"
+ },
+ "landing": {
+  "headline": "Quale farmacia è aperta ora?",
+  "lead": "Le farmacie della Romania su una mappa, con gli orari dove noti e le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🕒",
+    "Aperto ora",
+    "Il filtro nasconde le farmacie che risultano chiuse. Quelle con orario sconosciuto restano visibili."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Un filtro a parte per le farmacie aperte giorno e notte."
+   ]
+  ],
+  "faq": [
+   [
+    "Gli orari sono affidabili?",
+    "Vengono da OpenStreetMap e possono essere vecchi o mancanti. Se è urgente, chiama prima. Emergenza medica: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Accessibile"
+ }
+}

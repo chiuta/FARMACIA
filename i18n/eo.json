@@ -1,0 +1,42 @@
+{
+ "tagline": "malfermitaj apotekoj proksime",
+ "singular": "Apoteko",
+ "fields": {
+  "operator": "Funkciiganto",
+  "opening_hours": "Horaro",
+  "phone": "Telefono",
+  "wheelchair": "Rulseĝa aliro",
+  "dispensing": "Liveras laŭ recepto"
+ },
+ "reports": {
+  "ok": "✅ Malfermita",
+  "closed": "🔒 Fermita",
+  "gone": "👻 Ne plu ekzistas"
+ },
+ "landing": {
+  "headline": "Kiu apoteko estas malfermita nun?",
+  "lead": "Apotekoj en Rumanio sur mapo, kun horaro kie konata kaj raportoj de homoj.",
+  "cards": [
+   [
+    "🕒",
+    "Nun malfermita",
+    "La filtrilo kaŝas apotekojn, pri kiuj oni scias, ke ili estas fermitaj. Tiuj sen konata horaro restas videblaj."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Aparta filtrilo por tagnoktaj apotekoj."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu la horaroj estas fidindaj?",
+    "Ili venas el OpenStreetMap kaj povas esti malaktualaj aŭ manki. Se urĝas, unue telefonu. Medicina krizo: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Alirebla"
+ }
+}

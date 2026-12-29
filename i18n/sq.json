@@ -1,0 +1,42 @@
+{
+ "tagline": "farmaci të hapura pranë teje",
+ "singular": "Farmaci",
+ "fields": {
+  "operator": "Operatori",
+  "opening_hours": "Orari",
+  "phone": "Telefoni",
+  "wheelchair": "Qasje me karrocë",
+  "dispensing": "Lëshon barna me recetë"
+ },
+ "reports": {
+  "ok": "✅ Hapur",
+  "closed": "🔒 Mbyllur",
+  "gone": "👻 S'ekziston më"
+ },
+ "landing": {
+  "headline": "Cila farmaci është hapur tani?",
+  "lead": "Farmacitë e Rumanisë në hartë, me orarin aty ku njihet dhe raporte nga njerëzit.",
+  "cards": [
+   [
+    "🕒",
+    "Hapur tani",
+    "Filtri fsheh farmacitë që dihet se janë mbyllur. Ato me orar të panjohur mbeten të dukshme."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Filtër më vete për farmacitë që punojnë gjithë kohën."
+   ]
+  ],
+  "faq": [
+   [
+    "A janë oraret të sakta?",
+    "Vijnë nga OpenStreetMap dhe mund të jenë të vjetra ose të mungojnë. Nëse është urgjente, telefono më parë. Urgjencë mjekësore: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Me qasje"
+ }
+}
