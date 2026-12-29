@@ -7,7 +7,7 @@
   "color": "#2e7d32",
   "data": "https://chiuta.ro/vatra-date/farmacia/",
   "tag": "vatra-farmacia",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "fields": {
     "operator": "Operator",
     "opening_hours": "Program",
@@ -118,6 +118,118 @@
         "h24": "24 h/24",
         "wc": "♿ Accessible"
       }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Care farmacie e deschisă acum?",
+      "lead": "Farmaciile din România pe hartă, cu program unde este cunoscut și cu rapoarte de la oameni.",
+      "cards": [
+        [
+          "🕒",
+          "Deschis acum",
+          "Filtrul ascunde farmaciile despre care se știe că sunt închise. Cele fără program cunoscut rămân vizibile."
+        ],
+        [
+          "🌙",
+          "Non-stop",
+          "Un filtru separat pentru farmaciile marcate 24/7."
+        ]
+      ],
+      "faq": [
+        [
+          "Programul e sigur?",
+          "Vine din OpenStreetMap și poate fi vechi sau lipsi. Pentru ceva urgent, sună înainte. La urgențe medicale: 112."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Which pharmacy is open now?",
+      "lead": "Pharmacies in Romania on a map, with opening hours where known and reports from people.",
+      "cards": [
+        [
+          "🕒",
+          "Open now",
+          "The filter hides pharmacies known to be closed. Those with unknown hours stay visible."
+        ],
+        [
+          "🌙",
+          "24/7",
+          "A separate filter for round-the-clock pharmacies."
+        ]
+      ],
+      "faq": [
+        [
+          "Are the hours reliable?",
+          "They come from OpenStreetMap and may be old or missing. If it is urgent, call first. Medical emergency: 112."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Melyik patika van nyitva?",
+      "lead": "Románia gyógyszertárai térképen, ahol ismert, nyitvatartással, és az emberek jelentéseivel.",
+      "cards": [
+        [
+          "🕒",
+          "Most nyitva",
+          "A szűrő elrejti a biztosan zárva lévőket. Az ismeretlen nyitvatartásúak láthatók maradnak."
+        ],
+        [
+          "🌙",
+          "Éjjel-nappal",
+          "Külön szűrő a 24 órás patikákra."
+        ]
+      ],
+      "faq": [
+        [
+          "Megbízható a nyitvatartás?",
+          "Az OpenStreetMapből jön, lehet régi vagy hiányozhat. Sürgős esetben telefonálj előbb. Vészhelyzet: 112."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Welche Apotheke hat offen?",
+      "lead": "Apotheken in Rumänien auf der Karte, mit bekannten Öffnungszeiten und Meldungen.",
+      "cards": [
+        [
+          "🕒",
+          "Jetzt geöffnet",
+          "Der Filter blendet sicher geschlossene aus. Apotheken ohne bekannte Zeiten bleiben sichtbar."
+        ],
+        [
+          "🌙",
+          "Rund um die Uhr",
+          "Eigener Filter für 24/7-Apotheken."
+        ]
+      ],
+      "faq": [
+        [
+          "Sind die Zeiten verlässlich?",
+          "Sie stammen aus OpenStreetMap und können veraltet sein oder fehlen. Wenn es eilt, vorher anrufen. Notfall: 112."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Quelle pharmacie est ouverte ?",
+      "lead": "Les pharmacies de Roumanie sur une carte, avec les horaires connus et les signalements.",
+      "cards": [
+        [
+          "🕒",
+          "Ouvert maintenant",
+          "Le filtre masque les pharmacies connues comme fermées. Celles sans horaires restent visibles."
+        ],
+        [
+          "🌙",
+          "24 h/24",
+          "Un filtre dédié aux pharmacies de garde permanente."
+        ]
+      ],
+      "faq": [
+        [
+          "Les horaires sont-ils fiables ?",
+          "Ils viennent d’OpenStreetMap et peuvent être anciens ou absents. En cas d’urgence, appelez avant. Urgence médicale : 112."
+        ]
+      ]
     }
   }
 }
