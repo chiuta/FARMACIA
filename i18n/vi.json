@@ -1,0 +1,42 @@
+{
+ "tagline": "hiệu thuốc đang mở gần bạn",
+ "singular": "Hiệu thuốc",
+ "fields": {
+  "operator": "Đơn vị vận hành",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại",
+  "wheelchair": "Lối cho xe lăn",
+  "dispensing": "Bán thuốc theo đơn"
+ },
+ "reports": {
+  "ok": "✅ Đang mở",
+  "closed": "🔒 Đã đóng",
+  "gone": "👻 Không còn"
+ },
+ "landing": {
+  "headline": "Hiệu thuốc nào đang mở?",
+  "lead": "Hiệu thuốc ở Romania trên bản đồ, kèm giờ mở cửa nếu biết và báo cáo của người dân.",
+  "cards": [
+   [
+    "🕒",
+    "Đang mở cửa",
+    "Bộ lọc ẩn các hiệu thuốc được biết là đang đóng. Nơi không rõ giờ vẫn hiện."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Bộ lọc riêng cho hiệu thuốc mở 24 giờ."
+   ]
+  ],
+  "faq": [
+   [
+    "Giờ mở cửa có tin được không?",
+    "Lấy từ OpenStreetMap, có thể cũ hoặc thiếu. Nếu gấp, hãy gọi trước. Cấp cứu y tế: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Dễ tiếp cận"
+ }
+}
