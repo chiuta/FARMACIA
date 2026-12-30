@@ -1,0 +1,42 @@
+{
+ "tagline": "apotek yang buka di dekat Anda",
+ "singular": "Apotek",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon",
+  "wheelchair": "Akses kursi roda",
+  "dispensing": "Melayani resep"
+ },
+ "reports": {
+  "ok": "✅ Buka",
+  "closed": "🔒 Tutup",
+  "gone": "👻 Sudah tidak ada"
+ },
+ "landing": {
+  "headline": "Apotek mana yang buka sekarang?",
+  "lead": "Apotek di Rumania di peta, dengan jam buka bila diketahui dan laporan warga.",
+  "cards": [
+   [
+    "🕒",
+    "Buka sekarang",
+    "Filter menyembunyikan apotek yang diketahui tutup. Yang jamnya tidak diketahui tetap terlihat."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Filter terpisah untuk apotek 24 jam."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah jam bukanya bisa dipercaya?",
+    "Berasal dari OpenStreetMap dan bisa jadi lama atau tidak ada. Jika mendesak, telepon dulu. Darurat medis: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Dapat diakses"
+ }
+}
