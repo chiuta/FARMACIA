@@ -1,0 +1,42 @@
+{
+ "tagline": "avatud apteegid sinu lähedal",
+ "singular": "Apteek",
+ "fields": {
+  "operator": "Haldaja",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon",
+  "wheelchair": "Ratastooliga ligipääs",
+  "dispensing": "Väljastab retseptiravimeid"
+ },
+ "reports": {
+  "ok": "✅ Avatud",
+  "closed": "🔒 Suletud",
+  "gone": "👻 Kadunud"
+ },
+ "landing": {
+  "headline": "Milline apteek on praegu avatud?",
+  "lead": "Rumeenia apteegid kaardil koos teadaolevate lahtiolekuaegade ja inimeste teadetega.",
+  "cards": [
+   [
+    "🕒",
+    "Praegu avatud",
+    "Filter peidab apteegid, mis on teadaolevalt suletud. Teadmata aegadega jäävad nähtavale."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Eraldi filter ööpäev läbi avatud apteekidele."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas lahtiolekuajad on usaldusväärsed?",
+    "Need pärinevad OpenStreetMapist ja võivad olla vananenud või puududa. Kui on kiire, helista enne. Meditsiiniline hädaolukord: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Ligipääsetav"
+ }
+}

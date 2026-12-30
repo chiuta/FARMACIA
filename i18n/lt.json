@@ -1,0 +1,42 @@
+{
+ "tagline": "atidarytos vaistinės netoliese",
+ "singular": "Vaistinė",
+ "fields": {
+  "operator": "Operatorius",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas",
+  "wheelchair": "Pritaikyta neįgaliųjų vežimėliui",
+  "dispensing": "Išduoda receptinius vaistus"
+ },
+ "reports": {
+  "ok": "✅ Atidaryta",
+  "closed": "🔒 Uždaryta",
+  "gone": "👻 Dingusi"
+ },
+ "landing": {
+  "headline": "Kuri vaistinė dabar atidaryta?",
+  "lead": "Vaistinės Rumunijoje žemėlapyje su žinomu darbo laiku ir žmonių pranešimais.",
+  "cards": [
+   [
+    "🕒",
+    "Dabar atidaryta",
+    "Filtras slepia vaistines, apie kurias žinoma, kad uždarytos. Su nežinomu laiku lieka matomos."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Atskiras visą parą dirbančių vaistinių filtras."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar darbo laikas patikimas?",
+    "Jis iš OpenStreetMap ir gali būti pasenęs arba jo nėra. Jei skubu, pirma paskambinkite. Medicininė nelaimė: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Pritaikyta"
+ }
+}

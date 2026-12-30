@@ -1,0 +1,42 @@
+{
+ "tagline": "cógaslanna oscailte in aice leat",
+ "singular": "Cógaslann",
+ "fields": {
+  "operator": "Oibreoir",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón",
+  "wheelchair": "Rochtain do chathaoir rothaí",
+  "dispensing": "Dáileann oideas"
+ },
+ "reports": {
+  "ok": "✅ Ar oscailt",
+  "closed": "🔒 Dúnta",
+  "gone": "👻 Imithe"
+ },
+ "landing": {
+  "headline": "Cén chógaslann atá ar oscailt anois?",
+  "lead": "Cógaslanna sa Rómáin ar léarscáil, leis na huaireanta oscailte atá ar eolas agus tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "🕒",
+    "Ar oscailt anois",
+    "Ceileann an scagaire cógaslanna atá ar eolas a bheith dúnta. Fanann na cinn gan uaireanta le feiceáil."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Scagaire ar leith do chógaslanna 24 uair."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil na huaireanta iontaofa?",
+    "Is ó OpenStreetMap iad agus d’fhéadfadh siad a bheith as dáta nó ar iarraidh. Má tá práinn ann, cuir glaoch ar dtús. Éigeandáil leighis: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Inrochtana"
+ }
+}

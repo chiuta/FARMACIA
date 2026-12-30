@@ -1,0 +1,42 @@
+{
+ "tagline": "open apotheken in de buurt",
+ "singular": "Apotheek",
+ "fields": {
+  "operator": "Exploitant",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon",
+  "wheelchair": "Rolstoeltoegang",
+  "dispensing": "Levert medicijnen op recept"
+ },
+ "reports": {
+  "ok": "✅ Open",
+  "closed": "🔒 Gesloten",
+  "gone": "👻 Verdwenen"
+ },
+ "landing": {
+  "headline": "Welke apotheek is nu open?",
+  "lead": "Apotheken in Roemenië op een kaart, met openingstijden waar bekend en meldingen van mensen.",
+  "cards": [
+   [
+    "🕒",
+    "Nu open",
+    "Het filter verbergt apotheken waarvan bekend is dat ze dicht zijn. Met onbekende tijden blijven ze zichtbaar."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Een apart filter voor apotheken die dag en nacht open zijn."
+   ]
+  ],
+  "faq": [
+   [
+    "Kloppen de openingstijden?",
+    "Ze komen uit OpenStreetMap en kunnen verouderd zijn of ontbreken. Bij haast: bel eerst. Medisch noodgeval: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Toegankelijk"
+ }
+}

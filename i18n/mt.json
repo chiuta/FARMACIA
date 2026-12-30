@@ -1,0 +1,42 @@
+{
+ "tagline": "spiżeriji miftuħa qribek",
+ "singular": "Spiżerija",
+ "fields": {
+  "operator": "Operatur",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon",
+  "wheelchair": "Aċċess bis-siġġu tar-roti",
+  "dispensing": "Tagħti mediċini bir-riċetta"
+ },
+ "reports": {
+  "ok": "✅ Miftuħa",
+  "closed": "🔒 Magħluqa",
+  "gone": "👻 M’għadhiex hemm"
+ },
+ "landing": {
+  "headline": "Liema spiżerija miftuħa issa?",
+  "lead": "Spiżeriji fir-Rumanija fuq mappa, bil-ħinijiet fejn magħrufa u r-rapporti tan-nies.",
+  "cards": [
+   [
+    "🕒",
+    "Miftuħ issa",
+    "Il-filtru jaħbi spiżeriji magħrufa li huma magħluqa. Dawk b’ħinijiet mhux magħrufa jibqgħu jidhru."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Filtru separat għal spiżeriji miftuħa 24 siegħa."
+   ]
+  ],
+  "faq": [
+   [
+    "Il-ħinijiet affidabbli?",
+    "Jiġu minn OpenStreetMap u jistgħu jkunu qodma jew neqsin. Jekk urġenti, ċempel l-ewwel. Emerġenza medika: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Aċċessibbli"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "atvērtas aptiekas tavā tuvumā",
+ "singular": "Aptieka",
+ "fields": {
+  "operator": "Apsaimniekotājs",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis",
+  "wheelchair": "Pieejams ratiņkrēslā",
+  "dispensing": "Izsniedz recepšu zāles"
+ },
+ "reports": {
+  "ok": "✅ Atvērta",
+  "closed": "🔒 Slēgta",
+  "gone": "👻 Pazudusi"
+ },
+ "landing": {
+  "headline": "Kura aptieka tagad atvērta?",
+  "lead": "Aptiekas Rumānijā kartē ar zināmajiem darba laikiem un cilvēku ziņojumiem.",
+  "cards": [
+   [
+    "🕒",
+    "Atvērts",
+    "Filtrs paslēpj aptiekas, par kurām zināms, ka tās ir slēgtas. Ar nezināmu laiku tās paliek redzamas."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Atsevišķs filtrs diennakts aptiekām."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai darba laiks ir uzticams?",
+    "Tas ņemts no OpenStreetMap un var būt novecojis vai trūkt. Ja steidzami, vispirms piezvani. Medicīniska ārkārtas situācija: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Pieejams"
+ }
+}

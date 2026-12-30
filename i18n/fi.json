@@ -1,0 +1,42 @@
+{
+ "tagline": "avoimet apteekit lähelläsi",
+ "singular": "Apteekki",
+ "fields": {
+  "operator": "Ylläpitäjä",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin",
+  "wheelchair": "Esteetön pyörätuolilla",
+  "dispensing": "Toimittaa reseptilääkkeitä"
+ },
+ "reports": {
+  "ok": "✅ Auki",
+  "closed": "🔒 Kiinni",
+  "gone": "👻 Kadonnut"
+ },
+ "landing": {
+  "headline": "Mikä apteekki on nyt auki?",
+  "lead": "Romanian apteekit kartalla, tunnetut aukioloajat ja ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "🕒",
+    "Nyt auki",
+    "Suodatin piilottaa apteekit, joiden tiedetään olevan kiinni. Tuntemattomat ajat pysyvät näkyvissä."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Oma suodatin ympäri vuorokauden auki oleville apteekeille."
+   ]
+  ],
+  "faq": [
+   [
+    "Ovatko aukioloajat luotettavia?",
+    "Ne tulevat OpenStreetMapista ja voivat olla vanhentuneita tai puuttua. Jos on kiire, soita ensin. Lääketieteellinen hätätilanne: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Esteetön"
+ }
+}

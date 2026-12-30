@@ -1,0 +1,42 @@
+{
+ "tagline": "odprte lekarne v bližini",
+ "singular": "Lekarna",
+ "fields": {
+  "operator": "Upravljavec",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon",
+  "wheelchair": "Dostop z vozičkom",
+  "dispensing": "Izdaja zdravila na recept"
+ },
+ "reports": {
+  "ok": "✅ Odprto",
+  "closed": "🔒 Zaprto",
+  "gone": "👻 Ni je več"
+ },
+ "landing": {
+  "headline": "Katera lekarna je zdaj odprta?",
+  "lead": "Lekarne v Romuniji na zemljevidu z znanim delovnim časom in sporočili ljudi.",
+  "cards": [
+   [
+    "🕒",
+    "Zdaj odprto",
+    "Filter skrije lekarne, za katere se ve, da so zaprte. Tiste z neznanim urnikom ostanejo vidne."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Ločen filter za lekarne, odprte 24 ur."
+   ]
+  ],
+  "faq": [
+   [
+    "Je delovni čas zanesljiv?",
+    "Izhaja iz OpenStreetMap in je lahko zastarel ali manjka. Če se mudi, prej pokličite. Nujna medicinska pomoč: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Dostopno"
+ }
+}
