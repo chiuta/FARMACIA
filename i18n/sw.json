@@ -1,0 +1,42 @@
+{
+ "tagline": "maduka ya dawa yaliyo wazi karibu nawe",
+ "singular": "Duka la dawa",
+ "fields": {
+  "operator": "Mwendeshaji",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu",
+  "wheelchair": "Ufikiaji wa kiti cha magurudumu",
+  "dispensing": "Linatoa dawa za cheti cha daktari"
+ },
+ "reports": {
+  "ok": "✅ Wazi",
+  "closed": "🔒 Limefungwa",
+  "gone": "👻 Halipo tena"
+ },
+ "landing": {
+  "headline": "Duka gani la dawa liko wazi sasa?",
+  "lead": "Maduka ya dawa nchini Romania kwenye ramani, na saa za kazi pale zinapojulikana na ripoti za watu.",
+  "cards": [
+   [
+    "🕒",
+    "Imefunguliwa sasa",
+    "Kichujio kinaficha maduka yanayojulikana kuwa yamefungwa. Yasiyojulikana saa zake yanabaki."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Kichujio tofauti cha maduka yanayofanya kazi saa 24."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, saa hizo zinaaminika?",
+    "Zinatoka OpenStreetMap na zinaweza kuwa za zamani au kukosekana. Kama ni haraka, piga simu kwanza. Dharura ya kiafya: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Inafikika"
+ }
+}
