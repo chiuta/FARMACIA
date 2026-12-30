@@ -1,0 +1,42 @@
+{
+ "tagline": "åpne apotek nær deg",
+ "singular": "Apotek",
+ "fields": {
+  "operator": "Operatør",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon",
+  "wheelchair": "Rullestoltilgang",
+  "dispensing": "Utleverer reseptbelagte legemidler"
+ },
+ "reports": {
+  "ok": "✅ Åpent",
+  "closed": "🔒 Stengt",
+  "gone": "👻 Borte"
+ },
+ "landing": {
+  "headline": "Hvilket apotek er åpent nå?",
+  "lead": "Apotek i Romania på et kart, med åpningstider der de er kjent og rapporter fra folk.",
+  "cards": [
+   [
+    "🕒",
+    "Åpent nå",
+    "Filteret skjuler apotek som man vet er stengt. De med ukjente åpningstider vises fortsatt."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Et eget filter for døgnåpne apotek."
+   ]
+  ],
+  "faq": [
+   [
+    "Kan man stole på åpningstidene?",
+    "De kommer fra OpenStreetMap og kan være utdaterte eller mangle. Haster det, ring først. Medisinsk nødstilfelle: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Tilgjengelig"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "mga bukas na botikang malapit sa iyo",
+ "singular": "Botika",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Oras",
+  "phone": "Telepono",
+  "wheelchair": "Access sa wheelchair",
+  "dispensing": "Nagbibigay ng gamot na may reseta"
+ },
+ "reports": {
+  "ok": "✅ Bukas",
+  "closed": "🔒 Sarado",
+  "gone": "👻 Wala na"
+ },
+ "landing": {
+  "headline": "Aling botika ang bukas ngayon?",
+  "lead": "Mga botika sa Romania sa mapa, may oras ng pagbubukas kung alam at mga ulat mula sa mga tao.",
+  "cards": [
+   [
+    "🕒",
+    "Bukas ngayon",
+    "Itinatago ng filter ang mga botikang alam na sarado. Nananatiling nakikita ang mga hindi alam ang oras."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Hiwalay na filter para sa mga botikang bukas 24 oras."
+   ]
+  ],
+  "faq": [
+   [
+    "Maaasahan ba ang mga oras?",
+    "Galing ang mga ito sa OpenStreetMap at maaaring luma o kulang. Kung apurahan, tumawag muna. Emergency medikal: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Accessible"
+ }
+}
