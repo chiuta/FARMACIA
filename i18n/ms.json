@@ -1,0 +1,42 @@
+{
+ "tagline": "farmasi yang buka berdekatan anda",
+ "singular": "Farmasi",
+ "fields": {
+  "operator": "Pengendali",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon",
+  "wheelchair": "Akses kerusi roda",
+  "dispensing": "Membekalkan ubat preskripsi"
+ },
+ "reports": {
+  "ok": "✅ Buka",
+  "closed": "🔒 Tutup",
+  "gone": "👻 Sudah tiada"
+ },
+ "landing": {
+  "headline": "Farmasi mana yang buka sekarang?",
+  "lead": "Farmasi di Romania pada peta, dengan waktu operasi yang diketahui dan laporan orang ramai.",
+  "cards": [
+   [
+    "🕒",
+    "Buka sekarang",
+    "Penapis menyembunyikan farmasi yang diketahui tutup. Yang waktunya tidak diketahui kekal."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Penapis khusus farmasi 24 jam."
+   ]
+  ],
+  "faq": [
+   [
+    "Bolehkah waktu operasi dipercayai?",
+    "Ia daripada OpenStreetMap, mungkin lapuk atau tiada. Jika mendesak, telefon dahulu. Kecemasan perubatan: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Mudah diakses"
+ }
+}
