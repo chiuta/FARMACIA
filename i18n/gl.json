@@ -1,0 +1,42 @@
+{
+ "tagline": "farmacias abertas preto de ti",
+ "singular": "Farmacia",
+ "fields": {
+  "operator": "Operador",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "wheelchair": "Acceso en cadeira de rodas",
+  "dispensing": "Dispensa receitas"
+ },
+ "reports": {
+  "ok": "✅ Aberta",
+  "closed": "🔒 Pechada",
+  "gone": "👻 Xa non está"
+ },
+ "landing": {
+  "headline": "Que farmacia está aberta agora?",
+  "lead": "Farmacias de Romanía nun mapa, co horario onde se coñece e avisos da xente.",
+  "cards": [
+   [
+    "🕒",
+    "Aberto agora",
+    "O filtro agocha as farmacias das que se sabe que están pechadas. As de horario descoñecido seguen visibles."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Un filtro á parte para as farmacias abertas as 24 horas."
+   ]
+  ],
+  "faq": [
+   [
+    "Son fiables os horarios?",
+    "Veñen de OpenStreetMap e poden ser antigos ou faltar. Se é urxente, chama antes. Emerxencia médica: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Accesible"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tagline": "dermanxaneyên vekirî yên nêzîkî te",
+ "singular": "Dermanxane",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon",
+  "wheelchair": "Gihîştina bi kursiya bi teker",
+  "dispensing": "Dermanên bi reçete dide"
+ },
+ "reports": {
+  "ok": "✅ Vekirî",
+  "closed": "🔒 Girtî",
+  "gone": "👻 Êdî tune"
+ },
+ "landing": {
+  "headline": "Niha kîjan dermanxane vekirî ye?",
+  "lead": "Dermanxaneyên Romanyayê li ser nexşeyê, bi demjimêrên vekirinê li cihên naskirî û ragihandinên mirovan.",
+  "cards": [
+   [
+    "🕒",
+    "Niha vekirî ye",
+    "Parzûn dermanxaneyên ku tê zanîn girtî ne vedişêre. Yên ku demjimêrên wan nayên zanîn xuya dimînin."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Parzûneke cuda ji bo dermanxaneyên 24 saetan."
+   ]
+  ],
+  "faq": [
+   [
+    "Demjimêr pêbawer in?",
+    "Ew ji OpenStreetMap tên û dibe ku kevn bin an tune bin. Heke lezgîn be, pêşî telefon bike. Rewşa awarte ya tenduristiyê: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Gihîştbar"
+ }
+}

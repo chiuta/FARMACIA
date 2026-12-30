@@ -1,0 +1,42 @@
+{
+ "tagline": "àwọn ilé ìtajà oògùn tó ṣí nítòsí rẹ",
+ "singular": "Ilé ìtajà oògùn",
+ "fields": {
+  "operator": "Olùṣàkóso",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù",
+  "wheelchair": "Ìwọlé fún kẹ̀kẹ́ arọ",
+  "dispensing": "Ó ń ta oògùn tí dókítà kọ"
+ },
+ "reports": {
+  "ok": "✅ Ó ṣí",
+  "closed": "🔒 Ó ti pa",
+  "gone": "👻 Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Ilé ìtajà oògùn wo ló ṣí báyìí?",
+  "lead": "Àwọn ilé ìtajà oògùn ní Romania lórí máàpù, pẹ̀lú wákàtí ìṣílẹ̀kùn níbi tí a mọ̀ àti ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "🕒",
+    "Ó ṣí báyìí",
+    "Asẹ́ náà ń fi àwọn ilé ìtajà oògùn tí a mọ̀ pé wọ́n ti pa pamọ́. Àwọn tí a kò mọ wákàtí wọn ṣì máa hàn."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Asẹ́ ọ̀tọ̀ fún àwọn ilé ìtajà oògùn tó ń ṣiṣẹ́ tọ̀sán-tòru."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé àwọn wákàtí náà ṣeé gbẹ́kẹ̀lé?",
+    "Wọ́n wá láti OpenStreetMap, wọ́n sì lè ti pẹ́ tàbí kí wọ́n má sí. Tí ó bá jẹ́ kánjúkánjú, kọ́kọ́ pè. Pàjáwìrì ìlera: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Ó ṣeé dé"
+ }
+}

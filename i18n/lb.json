@@ -1,0 +1,42 @@
+{
+ "tagline": "oppen Apdikten an Ärer Géigend",
+ "singular": "Apdikt",
+ "fields": {
+  "operator": "Bedreiwer",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon",
+  "wheelchair": "Zougang mam Rollstull",
+  "dispensing": "Gëtt Medikamenter op Rezept"
+ },
+ "reports": {
+  "ok": "✅ Op",
+  "closed": "🔒 Zou",
+  "gone": "👻 Fort"
+ },
+ "landing": {
+  "headline": "Wéi eng Apdikt ass elo op?",
+  "lead": "Apdikten a Rumänien op enger Kaart, mat Ëffnungszäiten, wou bekannt, a Meldunge vun de Leit.",
+  "cards": [
+   [
+    "🕒",
+    "Elo op",
+    "De Filter verstoppt Apdikten, vun deene bekannt ass, datt se zou sinn. Déi mat onbekannten Ëffnungszäite bleiwe siichtbar."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "En eegene Filter fir Apdikten, déi ronderëm d'Auer op sinn."
+   ]
+  ],
+  "faq": [
+   [
+    "Sinn d'Ëffnungszäiten zouverlässeg?",
+    "Si kommen aus OpenStreetMap a kënnen al sinn oder feelen. Wann et dréngend ass, rufft fir d'éischt un. Medezineschen Noutfall: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Zougänglech"
+ }
+}

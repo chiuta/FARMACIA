@@ -1,0 +1,42 @@
+{
+ "tagline": "otvorene apoteke u vašoj blizini",
+ "singular": "Apoteka",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "wheelchair": "Pristup za invalidska kolica",
+  "dispensing": "Izdaje lijekove na recept"
+ },
+ "reports": {
+  "ok": "✅ Otvoreno",
+  "closed": "🔒 Zatvoreno",
+  "gone": "👻 Nema više"
+ },
+ "landing": {
+  "headline": "Koja je apoteka sada otvorena?",
+  "lead": "Apoteke u Rumuniji na karti, s radnim vremenom gdje je poznato i prijavama građana.",
+  "cards": [
+   [
+    "🕒",
+    "Trenutno otvoreno",
+    "Filter skriva apoteke za koje se zna da su zatvorene. One s nepoznatim radnim vremenom ostaju vidljive."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Poseban filter za dežurne apoteke koje rade 24 sata."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je radno vrijeme pouzdano?",
+    "Dolazi iz OpenStreetMap i može biti zastarjelo ili nedostajati. Ako je hitno, prvo nazovite. Hitna medicinska pomoć: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Pristupačno"
+ }
+}

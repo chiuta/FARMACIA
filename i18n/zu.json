@@ -1,0 +1,42 @@
+{
+ "tagline": "amakhemisi avuliwe eduze nawe",
+ "singular": "Ikhemisi",
+ "fields": {
+  "operator": "Umsebenzisi ophethe",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo",
+  "wheelchair": "Ukufinyeleleka ngesihlalo sabakhubazekile",
+  "dispensing": "Liyayikhipha imithi kadokotela"
+ },
+ "reports": {
+  "ok": "✅ Kuvuliwe",
+  "closed": "🔒 Kuvaliwe",
+  "gone": "👻 Alisekho"
+ },
+ "landing": {
+  "headline": "Yiliphi ikhemisi elivulekile manje?",
+  "lead": "Amakhemisi aseRomania emephini, namahora okuvula lapho aziwa khona kanye nemibiko evela kubantu.",
+  "cards": [
+   [
+    "🕒",
+    "Kuvuliwe manje",
+    "Isihlungi sifihla amakhemisi aziwa ukuthi avaliwe. Lawo anamahora angaziwa ahlala ebonakala."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Isihlungi esihlukile samakhemisi avulwa amahora angu-24."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe amahora athembekile?",
+    "Avela ku-OpenStreetMap futhi kungenzeka aphelelwe yisikhathi noma ashode. Uma kuphuthuma, shaya ucingo kuqala. Isimo esiphuthumayo sezempilo: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Iyafinyeleleka"
+ }
+}

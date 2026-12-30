@@ -1,0 +1,42 @@
+{
+ "tagline": "opin apótek nálægt þér",
+ "singular": "Apótek",
+ "fields": {
+  "operator": "Rekstraraðili",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími",
+  "wheelchair": "Hjólastólaaðgengi",
+  "dispensing": "Afgreiðir lyfseðla"
+ },
+ "reports": {
+  "ok": "✅ Opið",
+  "closed": "🔒 Lokað",
+  "gone": "👻 Horfið"
+ },
+ "landing": {
+  "headline": "Hvaða apótek er opið núna?",
+  "lead": "Apótek í Rúmeníu á korti, með opnunartíma þar sem hann er þekktur og tilkynningum frá fólki.",
+  "cards": [
+   [
+    "🕒",
+    "Opið núna",
+    "Sían felur apótek sem vitað er að eru lokuð. Apótek með óþekktan opnunartíma sjást áfram."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Sérstök sía fyrir apótek sem eru opin allan sólarhringinn."
+   ]
+  ],
+  "faq": [
+   [
+    "Er opnunartíminn áreiðanlegur?",
+    "Hann kemur úr OpenStreetMap og getur verið úreltur eða vantað. Ef mikið liggur á, hringdu fyrst. Læknisfræðilegt neyðartilvik: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Aðgengilegt"
+ }
+}

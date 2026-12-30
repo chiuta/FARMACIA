@@ -1,0 +1,42 @@
+{
+ "tagline": "yaxınlığınızdakı açıq apteklər",
+ "singular": "Aptek",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "wheelchair": "Əlil arabası ilə giriş",
+  "dispensing": "Reseptlə dərman verir"
+ },
+ "reports": {
+  "ok": "✅ Açıqdır",
+  "closed": "🔒 Bağlıdır",
+  "gone": "👻 Artıq yoxdur"
+ },
+ "landing": {
+  "headline": "Hazırda hansı aptek açıqdır?",
+  "lead": "Rumıniyadakı apteklər xəritədə, məlum olduqda iş saatları və insanların bildirişləri ilə.",
+  "cards": [
+   [
+    "🕒",
+    "İndi açıqdır",
+    "Filtr bağlı olduğu məlum olan aptekləri gizlədir. İş saatları məlum olmayanlar görünməyə davam edir."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Gecə-gündüz işləyən apteklər üçün ayrıca filtr."
+   ]
+  ],
+  "faq": [
+   [
+    "İş saatları etibarlıdırmı?",
+    "Onlar OpenStreetMap-dən götürülür və köhnə və ya natamam ola bilər. Təcilidirsə, əvvəlcə zəng edin. Təcili tibbi yardım: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Əlçatan"
+ }
+}

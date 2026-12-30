@@ -1,0 +1,42 @@
+{
+ "tagline": "fferyllfeydd agored yn eich ymyl",
+ "singular": "Fferyllfa",
+ "fields": {
+  "operator": "Gweithredwr",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn",
+  "wheelchair": "Mynediad i gadair olwyn",
+  "dispensing": "Yn rhoi meddyginiaeth ar bresgripsiwn"
+ },
+ "reports": {
+  "ok": "✅ Ar agor",
+  "closed": "🔒 Ar gau",
+  "gone": "👻 Wedi mynd"
+ },
+ "landing": {
+  "headline": "Pa fferyllfa sydd ar agor nawr?",
+  "lead": "Fferyllfeydd yn Rwmania ar fap, gydag oriau agor lle maent yn hysbys ac adroddiadau gan bobl.",
+  "cards": [
+   [
+    "🕒",
+    "Ar agor nawr",
+    "Mae'r hidlydd yn cuddio fferyllfeydd y gwyddys eu bod ar gau. Mae'r rhai ag oriau anhysbys yn dal i'w gweld."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Hidlydd ar wahân ar gyfer fferyllfeydd sydd ar agor ddydd a nos."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'r oriau'n ddibynadwy?",
+    "Daw'r rhain o OpenStreetMap a gallant fod yn hen neu ar goll. Os yw'n fater brys, ffoniwch yn gyntaf. Argyfwng meddygol: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Hygyrch"
+ }
+}

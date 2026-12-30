@@ -1,0 +1,42 @@
+{
+ "tagline": "yaqiningizdagi ochiq dorixonalar",
+ "singular": "Dorixona",
+ "fields": {
+  "operator": "Operator",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon",
+  "wheelchair": "Nogironlar aravachasida kirish",
+  "dispensing": "Retsept boʻyicha dori beradi"
+ },
+ "reports": {
+  "ok": "✅ Ochiq",
+  "closed": "🔒 Yopiq",
+  "gone": "👻 Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Qaysi dorixona hozir ochiq?",
+  "lead": "Ruminiyadagi dorixonalar xaritada, maʼlum boʻlsa ish vaqti va odamlar xabarlari bilan.",
+  "cards": [
+   [
+    "🕒",
+    "Hozir ochiq",
+    "Filtr yopiqligi maʼlum dorixonalarni yashiradi. Ish vaqti nomaʼlumlari koʻrinib turadi."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Kecha-kunduz ishlaydigan dorixonalar uchun alohida filtr."
+   ]
+  ],
+  "faq": [
+   [
+    "Ish vaqti ishonchlimi?",
+    "U OpenStreetMapʼdan olinadi va eskirgan yoki yoʻq boʻlishi mumkin. Shoshilinch boʻlsa, avval qoʻngʻiroq qiling. Tibbiy favqulodda holat: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Qulay kirish"
+ }
+}

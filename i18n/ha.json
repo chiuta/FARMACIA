@@ -1,0 +1,42 @@
+{
+ "tagline": "kantunan magani a buɗe kusa da kai",
+ "singular": "Kantin magani",
+ "fields": {
+  "operator": "Mai gudanarwa",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya",
+  "wheelchair": "Shigar keken guragu",
+  "dispensing": "Yana ba da maganin da likita ya rubuta"
+ },
+ "reports": {
+  "ok": "✅ A buɗe",
+  "closed": "🔒 A rufe",
+  "gone": "👻 Ba ya nan"
+ },
+ "landing": {
+  "headline": "Wane kantin magani ne a buɗe yanzu?",
+  "lead": "Kantunan magani a Romania a kan taswira, tare da lokutan aiki inda aka sani da rahotannin mutane.",
+  "cards": [
+   [
+    "🕒",
+    "A buɗe yake yanzu",
+    "Matatar tana ɓoye kantunan magani da aka san a rufe suke. Waɗanda ba a san lokutansu ba suna nan a bayyane."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Matata ta daban don kantunan magani masu aiki dare da rana."
+   ]
+  ],
+  "faq": [
+   [
+    "Ana iya dogaro da lokutan aikin?",
+    "Daga OpenStreetMap suke, suna iya zama tsofaffi ko babu su. Idan da gaggawa, fara kira. Gaggawar lafiya: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Ana iya shiga"
+ }
+}

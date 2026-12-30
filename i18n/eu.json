@@ -1,0 +1,42 @@
+{
+ "tagline": "inguruko farmazia irekiak",
+ "singular": "Farmazia",
+ "fields": {
+  "operator": "Operadorea",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa",
+  "wheelchair": "Gurpil-aulkiarentzako sarbidea",
+  "dispensing": "Errezetak ematen ditu"
+ },
+ "reports": {
+  "ok": "✅ Irekita",
+  "closed": "🔒 Itxita",
+  "gone": "👻 Desagertuta"
+ },
+ "landing": {
+  "headline": "Zein farmazia dago irekita orain?",
+  "lead": "Errumaniako farmaziak mapan, ordutegiekin ezagutzen direnean eta jendearen jakinarazpenekin.",
+  "cards": [
+   [
+    "🕒",
+    "Orain irekita",
+    "Iragazkiak itxita daudela dakigun farmaziak ezkutatzen ditu. Ordutegi ezezaguna dutenak ikusgai geratzen dira."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "24 orduko farmazietarako iragazki bereizia."
+   ]
+  ],
+  "faq": [
+   [
+    "Fidagarriak dira ordutegiak?",
+    "OpenStreetMap-etik datoz eta zaharkituta egon daitezke edo falta. Presazkoa bada, deitu lehenik. Larrialdi medikoa: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Irisgarria"
+ }
+}

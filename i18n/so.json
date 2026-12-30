@@ -1,0 +1,42 @@
+{
+ "tagline": "farmasiyada furan ee kuu dhow",
+ "singular": "Farmasi",
+ "fields": {
+  "operator": "Hawlwadeenka",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon",
+  "wheelchair": "Gelitaanka kursiga curyaanka",
+  "dispensing": "Waxay bixisaa daawooyinka dhakhtarku qoro"
+ },
+ "reports": {
+  "ok": "✅ Wuu furan yahay",
+  "closed": "🔒 Wuu xiran yahay",
+  "gone": "👻 Ma joogo"
+ },
+ "landing": {
+  "headline": "Farmasigee hadda furan?",
+  "lead": "Farmasiyada Romania oo khariidad ku yaal, leh saacadaha furitaanka meesha la yaqaan iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "🕒",
+    "Hadda wuu furan yahay",
+    "Shaandhadu waxay qarisaa farmasiyada la og yahay inay xiran yihiin. Kuwa saacadahooda aan la aqoon way muuqanayaan."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Shaandho gaar ah oo farmasiyada furan 24-ka saacadood."
+   ]
+  ],
+  "faq": [
+   [
+    "Saacadaha ma lagu kalsoonaan karaa?",
+    "Waxay ka yimaadaan OpenStreetMap, waxaana laga yaabaa inay duugoobeen ama maqan yihiin. Haddii ay degdeg tahay, marka hore soo wac. Xaalad caafimaad oo degdeg ah: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Waa la geli karaa"
+ }
+}
