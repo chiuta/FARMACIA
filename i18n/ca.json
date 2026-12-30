@@ -1,0 +1,42 @@
+{
+ "tagline": "farmàcies obertes a prop",
+ "singular": "Farmàcia",
+ "fields": {
+  "operator": "Operador",
+  "opening_hours": "Horari",
+  "phone": "Telèfon",
+  "wheelchair": "Accés amb cadira de rodes",
+  "dispensing": "Dispensa amb recepta"
+ },
+ "reports": {
+  "ok": "✅ Oberta",
+  "closed": "🔒 Tancada",
+  "gone": "👻 Ja no hi és"
+ },
+ "landing": {
+  "headline": "Quina farmàcia és oberta ara?",
+  "lead": "Farmàcies de Romania al mapa, amb l'horari conegut i avisos de la gent.",
+  "cards": [
+   [
+    "🕒",
+    "Obert ara",
+    "El filtre amaga les farmàcies que consten tancades. Les d'horari desconegut es mantenen."
+   ],
+   [
+    "🌙",
+    "24/7",
+    "Filtre propi per a farmàcies de 24 hores."
+   ]
+  ],
+  "faq": [
+   [
+    "L'horari és fiable?",
+    "Ve d'OpenStreetMap i pot ser antic o faltar. Si és urgent, truqueu abans. Urgències mèdiques: 112."
+   ]
+  ]
+ },
+ "filters": {
+  "h24": "24/7",
+  "wc": "♿ Accessible"
+ }
+}
